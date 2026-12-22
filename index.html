@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#151923">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Adem Emoji">
+  <title>Adem Emoji</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/adem-emoji.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark">A</div>
+      <div>
+        <p class="eyebrow">KİŞİSEL EMOJİ GALERİSİ</p>
+        <h1>Adem Emoji</h1>
+      </div>
+      <span class="version">v0.1</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">İLK TASARIMIN</p>
+      <h2>Kendi sembolünü<br>kolayca paylaş.</h2>
+      <p class="muted">Bu ilk sürüm bir emoji galerisi ve paylaşım uygulamasıdır. Henüz iOS sistem klavyesi değildir.</p>
+    </section>
+
+    <section class="gallery">
+      <div class="section-heading">
+        <h3>Emojilerim</h3>
+        <span class="count">1 tasarım</span>
+      </div>
+      <article class="emoji-card">
+        <div class="image-wrap">
+          <img src="assets/adem-emoji.png" alt="Adem Emoji ilk tasarım">
+        </div>
+        <div class="card-info">
+          <div>
+            <h4>Adem sembolü</h4>
+            <p class="muted small">İlk özel tasarım</p>
+          </div>
+          <span class="tag">PNG</span>
+        </div>
+        <div class="actions">
+          <button class="primary" id="shareBtn">Paylaş</button>
+          <button class="secondary" id="saveBtn">Görseli kaydet</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="notice">
+      <strong>Nasıl çalışır?</strong>
+      <p>Paylaş düğmesi iPhone'un paylaşım menüsünü açar. Buradan WhatsApp'ı seçerek görseli mesaj olarak gönderebilirsin. Bu, Unicode emoji değil, görsel paylaşımıdır.</p>
+    </section>
+
+    <footer>Adem Emoji · İlk prototip</footer>
+  </main>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
+    }
+  </script>
+</body>
+</html>

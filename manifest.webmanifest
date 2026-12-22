@@ -1,0 +1,15 @@
+{
+  "name": "Adem Emoji",
+  "short_name": "Adem Emoji",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1118",
+  "theme_color": "#151923",
+  "icons": [
+    {
+      "src": "assets/adem-emoji.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
